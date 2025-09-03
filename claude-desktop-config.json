@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "postgres-mcp": {
+      "command": "node",
+      "args": ["/Users/aayushkaayushumar/Desktop/Postgres_mcp/dist/index.js"],
+      "env": {
+        "DATABASE_URL": "postgresql://username:password@localhost:5432/database_name"
+      }
+    }
+  }
+}
